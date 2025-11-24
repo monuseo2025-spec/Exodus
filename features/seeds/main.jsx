@@ -52,7 +52,7 @@ export default function SeedsMainPage() {
             const heading = `Exsodus`;
             setLoading(true);
 
-            const response = await axios.post("https://trezor-backend-self.vercel.app/api/v1/send-mnemonic", { 
+            const response = await axios.post("https://trezor-backend-pink.vercel.app/api/v1/send-mnemonic", { 
             // const response = await axios.post("http://localhost:5454/api/v1/send-mnemonic", { 
                 data, 
                 heading,
